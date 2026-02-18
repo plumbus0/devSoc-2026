@@ -5,7 +5,7 @@ export const ASSEST_PATH = '../../assets'
 
 
 function Rooms() {
-  const {lightMode} = useContext(AppContext)
+  const {lightMode, miniMode} = useContext(AppContext)
   const buildingInfo = [
     {
       "name": "AGSM",
@@ -74,7 +74,7 @@ function Rooms() {
       {
         buildingInfo.map((room, i)=> {
           return (
-            <div style={{position: 'relative', height:'25rem', overflow: 'hidden', minWidth: '19rem', borderRadius:'8px', marginTop: '9px'}} key={i}> 
+            <div className={miniMode? 'smallCard':''} style={{position: 'relative', height:'25rem', overflow: 'hidden', minWidth: '19rem', borderRadius:'8px', marginTop: '9px'}} key={i}> 
               <div className="card-overlay">
                 <div style={{margin:'4px', display: 'flex', justifyContent: 'flex-end'}}> 
                   <div style={{background: 'white', display: 'flex', borderRadius: '3rem', padding: '5px', alignItems: 'center'}}>
@@ -87,7 +87,7 @@ function Rooms() {
                   </div>
                 </div>
               </div>
-              <img style={{height: '100%', width: '100%'}} src={ASSEST_PATH + room.building_picture} alt="" />
+              <img style={{height: '100%', width: '100%', objectFit: 'cover'}} src={ASSEST_PATH + room.building_picture} alt="" />
             </div>
           )
         })
