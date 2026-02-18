@@ -1,0 +1,42 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wrap{
+  flex-wrap: wrap;
+}
+
+.dot{
+  width: 12px;
+  height: 12px;
+  border-radius: 4rem;
+  margin-right: 8px;
+}
+.red.dot {
+  background-color: red;
+}
+.green.dot {
+  background-color: rgb(67, 146, 91);
+}
+
+.card-overlay{
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition-duration: 0.3s;
+  cursor: pointer;
+}
+.card-overlay:hover{
+  background-color: #ef6c0052;
+}
+.dark{
+  background-color: #101214!important
+}
+.dark-component{
+  background: #ffffff40;
+  border-radius: 12px;
+}
